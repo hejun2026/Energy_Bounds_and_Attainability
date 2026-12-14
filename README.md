@@ -416,4 +416,4 @@ The uniform ratio `n^{-(2d−1)}` used as the comparison baseline is from
 > L. Qi, *The best rank-one approximation ratio of a tensor space*,
 > SIAM J. Matrix Anal. Appl. 32 (2011), no. 2, 430–442.
 
-> AI生成
+
